@@ -1,5 +1,5 @@
 +++
-date = '2026-10-26T11:16:56-07:00'
+date = '2025-10-25T11:16:56-07:00'
 draft = true
 title = 'Woven Into'
 tags = ['riso', 'design']
